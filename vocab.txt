@@ -1,0 +1,336 @@
+// Nguồn: Từ vựng và hội thoại do người học gửi (mua bán, thuê nhà, quyền đi lại trên đường), bài M151–M154
+# M151
+通行を妨げる|つうこうをさまたげる|cản trở việc đi lại
+囲繞地通行権|いにょうちつうこうけん|quyền đi qua đất bị bao quanh
+地役権|ちえきけん|quyền địa dịch
+公道|こうどう|đường công cộng
+私道|しどう|đường tư nhân
+前面私道|ぜんめんしどう|đường tư nhân phía trước bất động sản
+所有権|しょゆうけん|quyền sở hữu
+袋地|ふくろち|đất bị bao quanh, không giáp đường công cộng
+接道|せつどう|việc tiếp giáp với đường
+通行権|つうこうけん|quyền đi lại
+通行承諾書|つうこうしょうだくしょ|văn bản chấp thuận quyền đi lại
+近隣住民|きんりんじゅうみん|người dân sống lân cận
+共有道路|きょうゆうどうろ|đường dùng chung
+道路の所有権|どうろのしょゆうけん|quyền sở hữu con đường
+通行に関するトラブル|つうこうにかんするとらぶる|tranh chấp liên quan đến việc đi lại
+将来の賃借人|しょうらいのちんしゃくにん|người thuê nhà trong tương lai
+将来の購入者|しょうらいのこうにゅうしゃ|người mua trong tương lai
+署名・押印|しょめい・おういん|ký tên và đóng dấu
+この道は私道ですか？|このみちはしどうですか？|Con đường này có phải đường tư nhân không?
+袋地でも通行権があります。|ふくろちでもつうこうけんがあります。|Đất bị bao quanh vẫn có quyền đi lại.
+近隣住民から通行承諾書をもらいたいです。|きんりんじゅうみんからつうこうしょうだくしょをもらいたいです。|Tôi muốn xin văn bản chấp thuận quyền đi lại từ người dân lân cận.
+共有道路の所有権はありません。|きょうゆうどうろのしょゆうけんはありません。|Tôi không có quyền sở hữu đường dùng chung.
+将来の購入者も通行できますか？|しょうらいのこうにゅうしゃもつうこうできますか？|Người mua trong tương lai cũng đi lại được không?
+// M151: 18 từ, 5 câu
+
+# M152
+仲介手数料|ちゅうかいてすうりょう|phí môi giới
+振込|ふりこみ|chuyển khoản
+振込手数料|ふりこみてすうりょう|phí chuyển khoản
+銀行窓口|ぎんこうまどぐち|quầy giao dịch ngân hàng
+入金予約|にゅうきんよやく|đăng ký trước việc chuyển tiền
+振込依頼書|ふりこみいらいしょ|giấy yêu cầu chuyển khoản
+振込受付書|ふりこみうけつけしょ|giấy xác nhận tiếp nhận chuyển khoản
+敷金|しききん|tiền đặt cọc thuê nhà
+契約書|けいやくしょ|hợp đồng
+重要事項説明|じゅうようじこうせつめい|giải thích các nội dung quan trọng của hợp đồng bất động sản
+引き渡し|ひきわたし|bàn giao
+支払い|しはらい|thanh toán
+変更|へんこう|thay đổi
+口座|こうざ|tài khoản ngân hàng
+手数料|てすうりょう|phí, lệ phí
+仲介手数料は振込でお願いします。|ちゅうかいてすうりょうはふりこみでおねがいします。|Xin hãy trả phí môi giới bằng chuyển khoản.
+振込手数料はいくらですか？|ふりこみてすうりょうはいくらですか？|Phí chuyển khoản là bao nhiêu?
+銀行窓口で入金予約をしました。|ぎんこうまどぐちでにゅうきんよやくをしました。|Tôi đã đăng ký chuyển tiền trước tại quầy ngân hàng.
+敷金はまだ支払っていません。|しききんはまだしはらっていません。|Tôi vẫn chưa thanh toán tiền đặt cọc.
+重要事項説明の後で引き渡しをします。|じゅうようじこうせつめいのあとでひきわたしをします。|Việc bàn giao sẽ được tiến hành sau buổi giải thích nội dung quan trọng.
+// M152: 15 từ, 5 câu
+
+# M153
+勧めます|すすめます|khuyên, đề xuất
+発生いたします|はっせいいたします|phát sinh
+立ち会います|たちあいます|có mặt chứng kiến
+明確|めいかく|rõ ràng
+民法|みんぽう|bộ luật dân sự
+第二百十条|だいにひゃくじゅうじょう|điều 210
+道路|どうろ|con đường
+土地|とち|đất
+所有者|しょゆうしゃ|chủ sở hữu
+囲繞地|いにょうち|đất bao quanh
+法律上|ほうりつじょう|về mặt pháp luật
+契約|けいやく|hợp đồng
+登記|とうき|đăng ký quyền
+拒否|きょひ|từ chối
+設定|せってい|thiết lập
+別途費用|べっとひよう|chi phí phát sinh riêng
+可能性|かのうせい|khả năng
+説明|せつめい|giải thích
+確認|かくにん|xác nhận, kiểm tra
+取得|しゅとく|có được, lấy được
+当然|とうぜん|đương nhiên
+民法第二百十条を確認してください。|みんぽうだいにひゃくじゅうじょうをかくにんしてください。|Hãy kiểm tra Điều 210 Bộ luật Dân sự.
+契約の前に明確に説明してください。|けいやくのまえにめいかくにせつめいしてください。|Trước khi ký hợp đồng, hãy giải thích rõ ràng.
+土地の所有者は通行を拒否できません。|とちのしょゆうしゃはつうこうをきょひできません。|Chủ sở hữu đất không thể từ chối việc đi lại.
+登記の設定は別途費用が発生します。|とうきのせっていはべっとひようがはっせいします。|Việc thiết lập đăng ký sẽ phát sinh chi phí riêng.
+通行承諾書を取得できますか？|つうこうしょうだくしょをしゅとくできますか？|Có thể xin được văn bản chấp thuận quyền đi lại không?
+// M153: 21 từ, 5 câu
+
+# M154
+支払います|しはらいます|thanh toán
+妨げます|さまたげます|cản trở
+記載します|きさいします|ghi vào (giấy tờ)
+面倒|めんどう|phiền phức
+決済|けっさい|thanh toán, tất toán
+土曜日|どようび|thứ Bảy
+前日|ぜんじつ|ngày hôm trước
+控え|ひかえ|bản lưu
+入金|にゅうきん|tiền chuyển vào
+妹|いもうと|em gái (của tôi)
+不動産会社|ふどうさんがいしゃ|công ty bất động sản
+前面道路|ぜんめんどうろ|đường phía trước
+都合|つごう|sự thuận tiện, hoàn cảnh
+弊社|へいしゃ|công ty chúng tôi (khiêm nhường)
+書類|しょるい|giấy tờ, hồ sơ
+現在|げんざい|hiện tại
+もし|nếu, giả sử
+また|lại, thêm nữa
+よろしくお願いいたします|よろしくおねがいいたします|mong được giúp đỡ (trang trọng)
+スマートフォンにての振込でも問題はございません。|すまーとふぉんにてのふりこみでももんだいはございません。|Chuyển khoản bằng điện thoại thông minh cũng không có vấn đề gì.
+振込手数料はご負担ください。|ふりこみてすうりょうはごふたんください。|Vui lòng chịu phí chuyển khoản.
+決済当日が土曜日であるため、前日に銀行窓口にて、入金予約をお願いいたします。|けっさいとうじつがどようびであるため、ぜんじつにぎんこうまどぐちにて、にゅうきんよやくをおねがいいたします。|Vì ngày thanh toán rơi vào thứ Bảy nên vui lòng đăng ký chuyển tiền trước tại quầy ngân hàng vào ngày hôm trước.
+予約をして頂くと振込依頼書の控えもしくは振込受付書を渡されます。|よやくをしていただくとふりこみいらいしょのひかえもしくはふりこみうけつけしょをわたされます。|Sau khi đăng ký trước, bạn sẽ được nhận bản lưu giấy yêu cầu chuyển khoản hoặc giấy xác nhận tiếp nhận chuyển khoản.
+三十日に三万五千円入れます。|さんじゅうにちにさんまんごせんえんいれます。|Ngày 30 tôi sẽ chuyển 35.000 yên!
+敷金は十二月の最初の週になるのはこの前お伝えしました。|しききんはじゅうにがつのさいしょのしゅうになるのはこのまえおつたえしました。|Tôi đã nói với bạn lần trước rằng tiền đặt cọc sẽ được thanh toán vào tuần đầu tiên của tháng 12.
+妹から敷金のことで確認がありました。|いもうとからしききんのことでかくにんがありました。|Em gái tôi có hỏi lại về khoản tiền đặt cọc.
+もし都合がよければ、敷金も支払ってもらえると助かります。|もしつごうがよければ、しききんもしはらってもらえるとたすかります。|Nếu thuận tiện, bạn thanh toán cả tiền đặt cọc thì tốt quá.
+妹も不動産会社に支払わないといけないお金があるので。|いもうともふどうさんがいしゃにしはらわないといけないおかねがあるので。|Vì em gái tôi cũng có khoản tiền phải thanh toán cho công ty bất động sản.
+契約書にも敷金の支払いについて書いてあるので、もし支払わない場合は、また契約書を変更しないといけなくなって、いろいろ面倒になってしまいます。|けいやくしょにもしききんのしはらいについてかいてあるので、もししはらわないばあいは、またけいやくしょをへんこうしないといけなくなって、いろいろめんどうになってしまいます。|Trong hợp đồng cũng ghi về việc thanh toán tiền đặt cọc, nên nếu không thanh toán thì lại phải sửa hợp đồng, sẽ phát sinh nhiều phiền phức.
+現在住んでいる家についても、道路の所有権はありますが、前の近隣住民との間で、共有道路の通行について問題が起きており、通行に苦労しています。|げんざいすんでいるいえについても、どうろのしょゆうけんはありますが、まえのきんりんじゅうみんとのあいだで、きょうゆうどうろのつうこうについてもんだいがおきており、つうこうにくろうしています。|Ngay cả căn nhà hiện đang ở, dù có quyền sở hữu đường nhưng tôi cũng đang gặp vấn đề với hàng xóm cũ về việc đi lại trên đường chung và việc đi lại rất khó khăn.
+そのような経験があるため、今回の物件についても、道路の所有権がなく、仮に前面道路の所有者や近隣住民から通行を妨げられるようなことがあれば、非常に困ります。|そのようなけいけんがあるため、こんかいのぶっけんについても、どうろのしょゆうけんがなく、かりにぜんめんどうろのしょゆうしゃやきんりんじゅうみんからつうこうをさまたげられるようなことがあれば、ひじょうにこまります。|Vì đã có trải nghiệm như vậy nên đối với bất động sản lần này, nếu không có quyền sở hữu đường và bị chủ đường phía trước hoặc hàng xóm cản trở việc đi lại thì tôi sẽ gặp rất nhiều khó khăn.
+法律上、通行権が認められているとしても、実際に近隣住民とのトラブルが発生する可能性があるのであれば、安心して購入することはできません。|ほうりつじょう、つうこうけんがみとめられているとしても、じっさいにきんりんじゅうみんとのとらぶるがはっせいするかのうせいがあるのであれば、あんしんしてこうにゅうすることはできません。|Dù pháp luật công nhận quyền đi lại, nhưng nếu trên thực tế vẫn có khả năng xảy ra tranh chấp với hàng xóm thì tôi không thể yên tâm mua nhà.
+このような重要な問題であれば、最初の段階で詳しく説明していただきたかったです。|このようなじゅうようなもんだいであれば、さいしょのだんかいでくわしくせつめいしていただきたかったです。|Nếu là vấn đề quan trọng như thế này thì tôi mong được giải thích chi tiết ngay từ giai đoạn đầu.
+実際にどのような通行権があり、近隣住民とのトラブルが起きた場合にも問題なく通行できるのか、明確にご説明いただけますでしょうか。|じっさいにどのようなつうこうけんがあり、きんりんじゅうみんとのとらぶるがおきたばあいにももんだいなくつうこうできるのか、めいかくにごせつめいいただけますでしょうか。|Xin hãy giải thích rõ thực tế có quyền đi lại như thế nào và liệu khi xảy ra tranh chấp với hàng xóm tôi vẫn có thể đi lại bình thường hay không.
+将来のトラブルを防ぐため、共有道路の通行について、書面での通行承諾書をいただきたいと考えています。|しょうらいのとらぶるをふせぐため、きょうゆうどうろのつうこうについて、しょめんでのつうこうしょうだくしょをいただきたいとかんがえています。|Để ngăn ngừa tranh chấp trong tương lai, tôi muốn nhận được văn bản chấp thuận việc đi lại trên đường chung.
+その承諾書には、私本人だけでなく、私の家族、将来の賃借人、そして将来この物件を購入する方も通行できることを明記していただきたいです。|そのしょうだくしょには、わたしほんにんだけでなく、わたしのかぞく、しょうらいのちんしゃくにん、そしてしょうらいこのぶっけんをこうにゅうするかたもつうこうできることをめいきしていただきたいです。|Trong văn bản đó, tôi muốn ghi rõ không chỉ bản thân tôi mà cả gia đình, người thuê nhà trong tương lai và người mua bất động sản này sau này đều có quyền đi lại.
+また、書面の内容を確認し、署名・押印をしていただく際には、私も一緒に立ち会いたいと考えています。|また、しょめんのないようをかくにんし、しょめい・おういんをしていただくさいには、わたしもいっしょにたちあいたいとかんがえています。|Ngoài ra, khi kiểm tra nội dung văn bản và tiến hành ký tên, đóng dấu, tôi cũng muốn có mặt chứng kiến.
+このような条件で通行承諾書を取得することは可能でしょうか。|このようなじょうけんでつうこうしょうだくしょをしゅとくすることはかのうでしょうか。|Liệu có thể xin được văn bản chấp thuận quyền đi lại với những điều kiện như vậy không?
+十九日に弊社にお越し頂き、お話を聞かせて頂けませんでしょうか。|じゅうくにちにへいしゃにおこしいただき、おはなしをきかせていただけませんでしょうか。|Ngày 19, quý khách có thể đến công ty chúng tôi để trao đổi được không?
+引き渡しはその後とさせて頂きますので、お金のご準備は当日、必要ありません。|ひきわたしはそのあととさせていただきますので、おかねのごじゅんびはとうじつ、ひつようありません。|Việc bàn giao sẽ được thực hiện sau buổi trao đổi đó, vì vậy trong ngày hôm ấy quý khách không cần chuẩn bị tiền.
+何時であれば、ご都合がよろしいでしょうか。|なんじであれば、ごつごうがよろしいでしょうか。|Mấy giờ thì thuận tiện cho quý khách?
+また、通行の件は、十一月十四日、重要事項説明をさせて頂いた際に、ご説明をさせて頂いており、書類にも記載させております。|また、つうこうのけんは、じゅういちがつじゅうよっか、じゅうようじこうせつめいをさせていただいたさいに、ごせつめいをさせていただいており、しょるいにもきさいさせております。|Ngoài ra, về vấn đề đi lại, chúng tôi đã giải thích khi tiến hành giải thích các nội dung quan trọng vào ngày 14 tháng 11 và cũng đã ghi trong giấy tờ.
+ご連絡ありがとうございます。|ごれんらくありがとうございます。|Cảm ơn bạn đã liên lạc.
+明日、改めてお返事させていただきます。|あした、あらためておへんじさせていただきます。|Ngày mai tôi sẽ trả lời lại.
+よろしくお願いいたします。|よろしくおねがいいたします。|Mong bạn giúp đỡ.
+// M154: 19 từ, 26 câu
+
+# M156
+待ちます|まちます|đợi, chờ
+行きます|いきます|đi
+手入れをします|ていれをします|chăm sóc, bảo dưỡng
+大丈夫|だいじょうぶ|ổn, không sao
+お釣り|おつり|tiền thừa
+レジ|quầy thanh toán
+トイレ|nhà vệ sinh
+リンゴ|táo
+庭|にわ|khu vườn
+手入れ|ていれ|sự chăm sóc, bảo dưỡng
+予定|よてい|dự định
+明日|あした|ngày mai
+いくら|bao nhiêu
+ちょっと|một chút
+もう一度|もういちど|một lần nữa
+お願いします|おねがいします|xin nhờ, làm ơn
+ください|cho tôi, xin hãy
+なるほど|ra là thế, tôi hiểu rồi
+そうですね|vâng, đúng nhỉ
+これ、いくらですか？|これ、いくらですか？|Cái này bao nhiêu tiền ạ?
+すみません、これいくらですか？|すみません、これいくらですか？|Xin lỗi, cái này bao nhiêu tiền ạ?
+これください。|これください。|Cho tôi lấy cái này.
+リンゴ、これください。|りんご、これください。|Cho tôi lấy quả táo này.
+お釣りお願いします。|おつりおねがいします。|Xin trả lại tiền thừa.
+トイレはどこですか？|といれはどこですか？|Nhà vệ sinh ở đâu ạ?
+レジはどこですか？|れじはどこですか？|Quầy thanh toán ở đâu ạ?
+もう一度お願いします。|もういちどおねがいします。|Xin hãy nói lại một lần nữa.
+あ、いくらですか？|あ、いくらですか？|À, bao nhiêu tiền ạ?
+え、何ですか？|え、なんですか？|Ơ, cái gì ạ?
+そうですね。|そうですね。|Vâng, đúng nhỉ.
+そうなんですね。|そうなんですね。|À, ra là vậy.
+なるほど。|なるほど。|Ra là thế, tôi hiểu rồi.
+ちょっと待ってください。|ちょっとまってください。|Xin đợi một chút.
+大丈夫ですよ。|だいじょうぶですよ。|Không sao đâu.
+明日は何をしますか？|あしたはなにをしますか？|Ngày mai bạn làm gì?
+明日は庭の手入れをします。|あしたはにわのていれをします。|Ngày mai tôi sẽ chăm sóc khu vườn.
+明日は庭の手入れをする予定です。|あしたはにわのていれをするよていです。|Ngày mai tôi dự định chăm sóc khu vườn.
+明日は神戸ドームへ行きます。|あしたはこうべどーむへいきます。|Ngày mai tôi sẽ đi Kobe Dome.
+// M156: 19 từ, 19 câu
+
+# M157
+もてなします|tiếp đón, chiêu đãi
+示します|しめします|thể hiện, cho thấy
+感じます|かんじます|cảm nhận, cảm thấy
+励まされます|はげまされます|được khích lệ
+いただきます|nhận (khiêm nhường)
+温かい|あたたかい|ấm áp, nồng hậu
+寛大|かんだい|rộng lượng
+愛|あい|tình yêu thương
+家族|かぞく|gia đình
+おもてなし|lòng hiếu khách
+私たち|わたしたち|chúng tôi
+とても|rất
+いつも|luôn luôn
+本当に|ほんとうに|thật sự
+ありがとうございます|cảm ơn (trang trọng)
+よろしくお願いします|よろしくおねがいします|mong được giúp đỡ
+温かくもてなしてくださって、ありがとうございます。|あたたかくもてなしてくださって、ありがとうございます。|Cảm ơn vì đã tiếp đón chúng tôi rất nồng hậu.
+愛を示してくださって、ありがとうございます。|あいをしめしてくださって、ありがとうございます。|Cảm ơn vì đã thể hiện tình yêu thương với chúng tôi.
+愛を感じました。|あいをかんじました。|Chúng tôi đã cảm nhận được tình yêu thương.
+私たち家族は、とても励まされました。|わたしたちかぞくは、とてもはげまされました。|Gia đình chúng tôi đã được khích lệ rất nhiều.
+田中さん、温かくもてなしてくださって、ありがとうございます。|たなかさん、あたたかくもてなしてくださって、ありがとうございます。|Anh/chị Tanaka, cảm ơn vì đã tiếp đón gia đình chúng tôi rất nồng hậu.
+いつも寛大さや温かいおもてなしをいただき、本当にありがとうございました。|いつもかんだいさやあたたかいおもてなしをいただき、ほんとうにありがとうございました。|Cảm ơn rất nhiều vì lúc nào cũng dành cho chúng tôi sự rộng lượng và lòng hiếu khách ấm áp.
+私たち家族はとても励まされました。|わたしたちかぞくはとてもはげまされました。|Gia đình chúng tôi đã được khích lệ rất nhiều.
+ありがとうございます。|ありがとうございます。|Xin cảm ơn.
+よろしくお願いします。|よろしくおねがいします。|Mong bạn giúp đỡ.
+よろしくお願いいたします。|よろしくおねがいいたします。|Kính mong bạn giúp đỡ.
+// M157: 16 từ, 10 câu
+
+# M158
+入ります|はいります|vào
+聴講します|ちょうこうします|nghe giảng, dự thính
+聞きます|ききます|nghe
+勉強します|べんきょうします|học
+慣れます|なれます|quen
+上達します|じょうたつします|tiến bộ
+頑張ります|がんばります|cố gắng
+通います|かよいます|đi học, đi làm đều đặn
+難しい|むずかしい|khó
+楽しい|たのしい|vui
+ズーム|Zoom (họp trực tuyến)
+日本語|にほんご|tiếng Nhật
+学校|がっこう|trường học
+子供|こども|con cái, trẻ em
+今日|きょう|hôm nay
+昨日|きのう|hôm qua
+来週|らいしゅう|tuần sau
+学び合い|まなびあい|học cùng nhau
+楽しみ|たのしみ|sự mong chờ
+まだまだ|vẫn còn
+少しずつ|すこしずつ|từng chút một
+これから|từ nay về sau
+ありがとうございます|cảm ơn (trang trọng)
+もうズームに入りました。|もうずーむにはいりました。|Tôi đã vào Zoom rồi.
+今日は聴講させていただいて、聞きながら勉強して、慣れていきたいと思います。|きょうはちょうこうさせていただいて、ききながらべんきょうして、なれていきたいとおもいます。|Hôm nay tôi xin phép tham dự nghe giảng, vừa nghe vừa học và dần làm quen.
+ありがとうございます！昨日も楽しく勉強できました。|ありがとうございます！きのうもたのしくべんきょうできました。|Cảm ơn! Hôm qua tôi cũng đã học rất vui.
+まだまだ日本語は難しいですが、少しずつ上達できるように、これからも頑張りたいと思います。|まだまだにほんごはむずかしいですが、すこしずつじょうたつできるように、これからもがんばりたいとおもいます。|Tiếng Nhật vẫn còn khó với tôi, nhưng tôi muốn tiếp tục cố gắng để từng chút một tiến bộ hơn.
+来週の学び合いも楽しみにしています。|らいしゅうのまなびあいもたのしみにしています。|Tôi cũng mong chờ buổi học cùng nhau tuần tới.
+子供二人が日本の学校に通っています。|こどもふたりがにほんのがっこうにかよっています。|Hai con tôi đang theo học tại trường ở Nhật.
+子供二人とも、日本の学校に通っています。|こどもふたりとも、にほんのがっこうにかよっています。|Cả hai con tôi đều đang theo học tại trường ở Nhật.
+// M158: 23 từ, 7 câu
+
+# M159
+活かします|いかします|tận dụng, phát huy
+選びます|えらびます|chọn
+学びます|まなびます|học
+働きます|はたらきます|làm việc
+身につけます|みにつけます|trau dồi, có được (kỹ năng)
+試します|ためします|thử
+届きます|とどきます|được gửi đến
+使います|つかいます|dùng, sử dụng
+作ります|つくります|làm, tạo ra
+簡単|かんたん|đơn giản
+経験|けいけん|kinh nghiệm
+基礎|きそ|cơ bản, nền tảng
+卒業後|そつぎょうご|sau khi tốt nghiệp
+授業|じゅぎょう|tiết học
+興味|きょうみ|hứng thú, quan tâm
+知識|ちしき|kiến thức
+技術|ぎじゅつ|kỹ thuật, kỹ năng
+出願|しゅつがん|nộp hồ sơ đăng ký
+出願許可証|しゅつがんきょかしょう|giấy cho phép nộp hồ sơ
+発送状況|はっそうじょうきょう|tình trạng gửi hàng
+選考方法|せんこうほうほう|phương thức xét tuyển
+書類確認|しょるいかくにん|kiểm tra giấy tờ
+入試合格|にゅうしごうかく|trúng tuyển kỳ thi đầu vào
+キャド|CAD (thiết kế có máy tính hỗ trợ)
+アイティー|IT (công nghệ thông tin)
+オープンキャンパス|ngày hội trường mở (Open Campus)
+プログラム|chương trình
+ツール|công cụ
+サポート|hỗ trợ
+特に|とくに|đặc biệt
+以前|いぜん|trước đây
+もっと|nhiều hơn nữa
+しっかり|vững chắc, kỹ càng
+日本語で営業サポート|にほんごでえいぎょうさぽーと|hỗ trợ kinh doanh bằng tiếng Nhật
+企画部門のサポート|きかくぶもんのさぽーと|hỗ trợ bộ phận hoạch định, lập kế hoạch
+事業企画・経営企画|じぎょうきかく・けいえいきかく|hoạch định kinh doanh và quản lý doanh nghiệp
+外国人採用・採用業務|がいこくじんさいよう・さいようぎょうむ|tuyển dụng người nước ngoài và nghiệp vụ tuyển dụng
+どうしてオーアイシーを選んだんですか？|どうしておーあいしーをえらんだんですか？|Tại sao bạn chọn OIC?
+これまでの経験を活かして、オーアイシーでキャドとアイティーを基礎からしっかり学びたいです。|これまでのけいけんをいかして、おーあいしーできゃどとあいてぃーをきそからしっかりまなびたいです。|Tôi muốn tận dụng kinh nghiệm trước đây để học CAD và IT thật vững từ cơ bản tại OIC.
+卒業後は日本でキャドオペレーターとして働きたいです。|そつぎょうごはにほんできゃどおぺれーたーとしてはたらきたいです。|Sau khi tốt nghiệp, tôi muốn làm nhân viên vận hành CAD tại Nhật.
+オープンキャンパスで特にシーブイピーの授業に興味を持ち、もっと学びたいと思いました。|おーぷんきゃんぱすでとくにしーぶいぴーのじゅぎょうにきょうみをもち、もっとまなびたいとおもいました。|Trong buổi Open Campus, tôi đặc biệt hứng thú với tiết học CVP và muốn học thêm.
+以前、仕事でオートキャドを使った経験があります。|いぜん、しごとでおーときゃどをつかったけいけんがあります。|Trước đây tôi từng có kinh nghiệm sử dụng AutoCAD trong công việc.
+でも、今回は基礎からしっかり勉強して、もっとキャドの知識と技術を身につけたいです。|でも、こんかいはきそからしっかりべんきょうして、もっときゃどのちしきとぎじゅつをみにつけたいです。|Tuy nhiên, lần này tôi muốn học thật chắc từ cơ bản và trau dồi thêm kiến thức, kỹ năng CAD.
+クロードやチャットジーピーティーを使いながら、簡単なプログラムやツールを作って試しています。|くろーどやちゃっとじーぴーてぃーをつかいながら、かんたんなぷろぐらむやつーるをつくってためしています。|Tôi đang sử dụng Claude và ChatGPT để tạo thử các chương trình và công cụ đơn giản.
+これまでの経験を活かして、アイティーやキャドを基礎からしっかり学びたいんです。|これまでのけいけんをいかして、あいてぃーやきゃどをきそからしっかりまなびたいんです。|Tôi muốn tận dụng kinh nghiệm trước đây để học vững IT và CAD từ cơ bản.
+出願許可証がまだ届いていないのですが、発送状況を確認していただけますか？|しゅつがんきょかしょうがまだとどいていないのですが、はっそうじょうきょうをかくにんしていただけますか？|Tôi vẫn chưa nhận được giấy cho phép nộp hồ sơ, nhà trường có thể kiểm tra tình trạng gửi giúp tôi không?
+出願許可証取得の段階では、正式な入試合格にはなっていません。|しゅつがんきょかしょうしゅとくのだんかいでは、せいしきなにゅうしごうかくにはなっていません。|Ở giai đoạn nhận giấy cho phép nộp hồ sơ thì vẫn chưa được xem là chính thức trúng tuyển.
+出願時の選考方法は書類確認のみで大丈夫です。|しゅつがんじのせんこうほうほうはしょるいかくにんのみでだいじょうぶです。|Phương thức xét tuyển khi nộp hồ sơ chỉ cần kiểm tra giấy tờ là được.
+// M159: 37 từ, 11 câu
+
+# M160
+扱っております|あつかっております|đang kinh doanh, đang xử lý hoặc môi giới
+証明します|しょうめいします|chứng minh
+送ります|おくります|gửi
+撮ります|とります|chụp (ảnh)
+遊びます|あそびます|chơi
+分かります|わかります|hiểu, biết
+駐車場|ちゅうしゃじょう|bãi đỗ xe
+お住まい|おすまい|nơi ở, chỗ ở
+弊社|へいしゃ|công ty chúng tôi (khiêm nhường)
+戸建て|こだて|nhà riêng, nhà độc lập
+住み替え|すみかえ|chuyển sang nơi ở khác
+購入|こうにゅう|mua
+賃貸|ちんたい|thuê nhà, cho thuê nhà
+島|しま|hòn đảo
+所有権|しょゆうけん|quyền sở hữu
+書類|しょるい|giấy tờ, hồ sơ
+写真|しゃしん|ảnh
+専門学校|せんもんがっこう|trường chuyên môn, trường dạy nghề
+試験|しけん|kỳ thi
+今週|こんしゅう|tuần này
+土曜日|どようび|thứ Bảy
+たぶん|có lẽ
+かもしれません|có thể, biết đâu
+こんにちは|xin chào
+ご一報ください|ごいっぽうください|xin vui lòng liên hệ lại
+島の所有権を証明する書類を写真で撮って、こちらに送っていただけますか？|しまのしょゆうけんをしょうめいするしょるいをしゃしんでとって、こちらにおくっていただけますか？|Bạn có thể chụp ảnh giấy tờ chứng minh quyền sở hữu hòn đảo và gửi cho tôi được không?
+島の所有権が分かる書類を、写真で送っていただけますか？|しまのしょゆうけんがわかるしょるいを、しゃしんでおくっていただけますか？|Bạn có thể gửi ảnh giấy tờ thể hiện quyền sở hữu hòn đảo cho tôi được không?
+今週の土曜日は専門学校の試験があるので、遊びに行けないかもしれません。|こんしゅうのどようびはせんもんがっこうのしけんがあるので、あそびにいけないかもしれません。|Thứ Bảy tuần này tôi có kỳ thi ở trường chuyên môn nên có thể không đi chơi được.
+今週の土曜日、専門学校の試験があるから、たぶん遊びに行けないと思います。|こんしゅうのどようび、せんもんがっこうのしけんがあるから、たぶんあそびにいけないとおもいます。|Thứ Bảy tuần này vì có kỳ thi ở trường chuyên môn nên có lẽ tôi không đi chơi được.
+弊社は戸建ての購入と賃貸を扱っております。|へいしゃはこだてのこうにゅうとちんたいをあつかっております。|Công ty chúng tôi kinh doanh mua bán và cho thuê nhà riêng.
+// M160: 25 từ, 5 câu
+
+# M161
+身につける|みにつける|trang bị, lĩnh hội, nắm vững (kiến thức, kỹ năng)
+少しずつ|すこしずつ|từng chút một
+～ようになる|dần trở nên có thể, dần hình thành khả năng～
+～かもしれません|có thể, có lẽ～
+～と思います|～とおもいます|tôi nghĩ rằng～
+～ので|bởi vì, do～
+～から|vì, bởi vì～
+～ながら|vừa～ vừa～
+～だけでなく|không chỉ～ mà còn～
+～について|về, liên quan đến～
+～ていただけますか|bạn có thể vui lòng～ giúp tôi được không
+～させていただく|xin phép được～
+～たいと思います|～たいとおもいます|tôi mong muốn, tôi muốn～
+これまでの経験を活かして|これまでのけいけんをいかして|tận dụng kinh nghiệm từ trước đến nay
+基礎からしっかり|きそからしっかり|thật vững chắc từ cơ bản
+これ、いくらですか？|これ、いくらですか？|Cái này bao nhiêu tiền ạ?
+明日は庭の手入れをします。|あしたはにわのていれをします。|Ngày mai tôi sẽ chăm sóc khu vườn.
+子供二人とも、日本の学校に通っています。|こどもふたりとも、にほんのがっこうにかよっています。|Cả hai con tôi đều đang theo học tại trường ở Nhật.
+少しずつ話せるようになりたいと思います。|すこしずつはなせるようになりたいとおもいます。|Tôi muốn dần dần nói được.
+もう一度説明していただけますか？|もういちどせつめいしていただけますか？|Bạn có thể giải thích lại một lần nữa giúp tôi được không?
+// M161: 15 từ, 5 câu

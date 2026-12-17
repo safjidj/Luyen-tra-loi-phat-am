@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#f06292">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icon-180.png">
+<title>Tiếng Nhật công việc</title>
+<style>
+:root{color-scheme:light;--bg:#fff1f5;--card:#fff;--ink:#4a2433;--sub:#9a6277;--pk:#f06292;--pk2:#c2185b;--ok:#d9f2dc;--okl:#2e7d45;--no:#fde0dc;--nol:#c0432b;--line:#f4c2d3}
+@media(prefers-color-scheme:dark){:root{color-scheme:dark;--bg:#2a1420;--card:#3a1d2c;--ink:#ffeef4;--sub:#e0a9bd;--pk:#ff8fb3;--pk2:#ff8fb3;--ok:#1f4a33;--okl:#7fd197;--no:#4a2428;--nol:#ff9c88;--line:#6a3550}}
+*{box-sizing:border-box}
+body{margin:0;background:linear-gradient(#ffe3ec,var(--bg) 40%);background-attachment:fixed;color:var(--ink);font:16px/1.6 system-ui,sans-serif}
+@media(prefers-color-scheme:dark){body{background:linear-gradient(#3b1830,var(--bg) 40%)}}
+#petals{position:fixed;inset:0;pointer-events:none;overflow:hidden}
+#petals i{position:absolute;top:-30px;width:14px;height:11px;background:linear-gradient(135deg,#ffc1d6,#f48fb1);border-radius:150% 0 150% 0;opacity:.8;animation:fall linear infinite}
+@keyframes fall{to{transform:translate(60px,110vh) rotate(540deg)}}
+@media(prefers-reduced-motion:reduce){#petals{display:none}}
+main{position:relative;max-width:560px;margin:auto;padding:calc(14px + env(safe-area-inset-top)) 16px 110px}
+h1{font-size:1.5rem;margin:6px 0 2px;color:var(--pk2);text-align:center}
+.sub{text-align:center;color:var(--sub);margin:0 0 14px}
+button{font:inherit;color:inherit;background:var(--card);border:1.5px solid var(--line);border-radius:14px;padding:12px 14px;width:100%;text-align:left;cursor:pointer;margin-bottom:10px}
+button:focus-visible{outline:3px solid var(--pk)}
+.q{font-size:1.7rem;font-weight:700;margin:14px 0 6px;text-align:center;line-height:1.4}
+.rd{text-align:center;color:var(--sub);margin-bottom:14px}
+.ok{background:var(--ok);border-color:var(--okl)}.no{background:var(--no);border-color:var(--nol)}
+button:disabled{opacity:1}
+.bar{height:8px;background:var(--line);border-radius:8px;overflow:hidden;margin:8px 0}
+.bar i{display:block;height:100%;background:var(--pk);width:100%}
+.row{background:var(--card);border:1.5px solid var(--line);border-radius:14px;padding:10px 14px;margin-bottom:8px}
+.row b{font-size:1.15rem}.row small{color:var(--sub);display:block}
+.c{text-align:center}.big{font-size:3rem}
+nav{position:fixed;bottom:0;left:0;right:0;background:var(--card);border-top:1px solid var(--line);padding:12px 16px calc(12px + env(safe-area-inset-bottom))}
+nav div{max-width:528px;margin:auto;display:flex;gap:10px}nav button{margin:0;text-align:center}
+</style>
+</head>
+<body>
+<div id="petals"></div>
+<main id="app"></main>
+<nav><div><button onclick="home()">🏠 Trang chính</button></div></nav>
+<script src="vendor/motion.js"></script>
+<script>
+const $=document.getElementById.bind(document),app=$('app');
+const e=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+let D={},S={best:{},wrong:[]},T;
+try{S=Object.assign(S,JSON.parse(localStorage.bz||'{}'))}catch(x){}
+const save=()=>{try{localStorage.bz=JSON.stringify(S)}catch(x){}};
+const shuf=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.random()*(i+1)|0;[a[i],a[j]]=[a[j],a[i]]}return a};
+function parse(t){const L={};let c=null;for(let l of t.split(/\r?\n/)){l=l.trim();if(!l||l.startsWith('//'))continue;const h=l.match(/^#\s*([A-Z]{0,4}\d+)\s*$/);if(h){c=h[1];L[c]=L[c]||[];continue}if(!c)continue;const p=l.split('|').map(s=>s.trim());if(p.length<2||!p[0])continue;const x=p.length==2?{j:p[0],r:'',v:p[1]}:{j:p[0],r:p[1],v:p[2]};if(x.v)L[c].push({...x,s:/[。？]$/.test(x.j)})}return L}
+let V=[],warned=0;const loadV=()=>{try{V=speechSynthesis.getVoices()}catch(x){}};loadV();try{speechSynthesis.onvoiceschanged=loadV}catch(x){}
+const MALE=/ichiro|otoya|keita|takumi|hattori|ryu|male|男/i;
+function utter(t){const u=new SpeechSynthesisUtterance(t);u.lang='ja-JP';u.rate=.85;u.volume=1;loadV();
+const vs=V.filter(v=>v.lang.toLowerCase().replace('_','-').startsWith('ja')),m=vs.find(v=>MALE.test(v.name));
+if(m)u.voice=m;else{if(vs[0])u.voice=vs[0];u.pitch=.6}return u}
+function speak(t){try{const s=speechSynthesis;loadV();
+if(V.length&&!V.some(v=>/^ja/i.test(v.lang))&&!warned){warned=1;alert('Máy chưa có giọng tiếng Nhật. Trên iPhone: Cài đặt > Trợ năng > Nội dung đọc > Giọng nói > Tiếng Nhật, rồi tải một giọng.')}
+if(s.speaking||s.pending||s.paused)s.cancel();
+const u=utter(t);setTimeout(()=>{s.resume();s.speak(u)},80)}catch(x){}}
+let AC;function beep(f,d=.15,ty='sine'){try{AC=AC||new(window.AudioContext||window.webkitAudioContext)();if(AC.state!=='running')AC.resume();const o=AC.createOscillator(),g=AC.createGain();o.type=ty;o.frequency.value=f;g.gain.value=.15;o.connect(g);g.connect(AC.destination);o.start();o.stop(AC.currentTime+d)}catch(x){}}
+const ok=n=>{beep(523+n*60);setTimeout(()=>beep(659+n*60),90);setTimeout(()=>beep(784+n*60),180)};
+const bad=()=>beep(150,.3,'triangle');
+const lessonName=k=>'Bài '+k;
+let RID=0;function stopAll(){RID++;try{speechSynthesis.cancel()}catch(x){}}
+function readAll(k){const id=++RID,a=D[k];let i=0;const go=()=>{if(id!==RID||i>=a.length)return;const x=a[i++],s=speechSynthesis;s.cancel();const u=utter(x.r||x.j);u.onend=()=>setTimeout(go,900);u.onerror=()=>setTimeout(go,900);setTimeout(()=>s.speak(u),80)};go()}
+function home(){clearInterval(T);stopAll();const ks=Object.keys(D);
+app.innerHTML=`<h1>🌸 Tiếng Nhật công việc 🌸</h1><p class="sub">Từ vựng và câu thực tế: mua nhà, thuê nhà, thanh toán</p>`+
+ks.map(k=>{const n=D[k].length,b=S.best[k]||[];return `<button onclick="menu('${k}')"><b>${k}</b> · ${n} mục<br><small>${b.length?'Điểm cao: Nhật→Việt '+(b[0]??'–')+'% · Việt→Nhật '+(b[1]??'–')+'%':'Chưa làm bài'}</small></button>`}).join('')+
+(S.wrong.length?`<button onclick="quiz(null,0)">🔁 Ôn lại các từ sai (${S.wrong.length})</button>`:'')+
+`<button onclick="location.href='lab.html'">✨ Phòng thí nghiệm hiệu ứng (14 skill)</button>`+`<button onclick="location.href='games.html'">🎮 5 cách học kiểu game</button>`+`<button onclick="S.auto=S.auto===0?1:0;save();home()">🔊 Tự đọc: ${S.auto===0?'Tắt':'Bật'}</button><p class="sub">Từ 90% trở lên là đạt.</p>`;fx()}
+function fx(){try{Motion.animate('#app button',{opacity:[0,1],y:[16,0]},{delay:Motion.stagger(.05),duration:.4})}catch(x){}}
+function menu(k){app.innerHTML=`<h1>${k}</h1><p class="sub">${D[k].length} mục</p>
+<button onclick="study('${k}')">📖 Học danh sách</button>
+<button onclick="quiz('${k}',0)">✏️ Kiểm tra: Nhật → Việt</button>
+<button onclick="quiz('${k}',1)">✏️ Kiểm tra: Việt → Nhật</button>`}
+function study(k,hr=0,hv=0){app.innerHTML=`<h1>${k}</h1>
+<button onclick="readAll('${k}')">▶️ Tự đọc cả bài</button><button onclick="stopAll()">⏹ Dừng đọc</button>
+<button onclick="study('${k}',${1-hr},${hv})">${hr?'👁️ Hiện':'🙈 Ẩn'} cách đọc</button>
+<button onclick="study('${k}',${hr},${1-hv})">${hv?'👁️ Hiện':'🙈 Ẩn'} nghĩa</button>`+
+D[k].map((x,i)=>`<div class="row"><b>${e(x.j)}</b> <button style="width:auto;padding:2px 10px;margin:0" onclick="speak(D['${k}'][${i}].r||D['${k}'][${i}].j)" aria-label="Nghe">🔊</button>${x.r?`<small style="${hr?'visibility:hidden':''}">${e(x.r)}</small>`:''}<small style="${hv?'visibility:hidden':''}">${e(x.v)}</small></div>`).join('')}
+function quiz(k,mode){let items=k?D[k]:S.wrong.map(w=>w);if(!items.length)return home();
+const pool=Object.values(D).flat(),full=!!k,Q=shuf(items);let i=0,right=0,streak=0,score=0,miss=[];
+const txt=x=>mode?x.j+(x.r?'（'+x.r+'）':''):x.v;
+function next(){clearInterval(T);if(i>=Q.length)return end();const x=Q[i],long=x.j.length>8||x.v.length>30,max=long?20:12;
+const same=(k?D[k]:pool).filter(y=>txt(y)!==txt(x)),other=pool.filter(y=>txt(y)!==txt(x));
+let ds=[],seen=new Set([txt(x)]);for(const y of shuf(same).concat(shuf(other))){if(ds.length>=3)break;if(!seen.has(txt(y))){seen.add(txt(y));ds.push(y)}}
+const opts=shuf([x].concat(ds));let t=max,done=0;
+app.innerHTML=`<p class="sub">Câu ${i+1}/${Q.length} · Điểm ${score}${streak>1?' · 🔥'+streak:''}</p><div class="bar"><i id="tb"></i></div>
+<div class="q">${mode?e(x.v):e(x.j)}</div>${mode?'':`<div class="rd">${e(x.r)} <button style="width:auto;padding:2px 10px;margin:0" id="sp">🔊</button></div>`}`+
+opts.map((o,n)=>`<button id="o${n}">${e(txt(o))}</button>`).join('');
+const sp=$('sp');if(sp)sp.onclick=()=>speak(x.r||x.j);
+if(!mode&&S.auto!==0)speak(x.r||x.j);
+const fin=(pick)=>{if(done)return;done=1;clearInterval(T);const good=pick===x;opts.forEach((o,n)=>{const b=$('o'+n);b.disabled=true;if(o===x)b.classList.add('ok');else if(o===pick)b.classList.add('no')});
+if(good){streak++;right++;score+=100*Math.min(streak,5)+Math.max(0,Math.round(t))*10;ok(Math.min(streak,5));if((streak==3||streak==5)&&!(mode&&S.auto!==0))speak('すごい！');S.wrong=S.wrong.filter(w=>w.j+w.r!==x.j+x.r)}else{streak=0;bad();miss.push(x);if(!S.wrong.some(w=>w.j+w.r===x.j+x.r))S.wrong.push({j:x.j,r:x.r,v:x.v,s:x.s})}
+if(mode&&S.auto!==0)speak(x.r||x.j);save();i++;setTimeout(next,good?1100:2200)};
+opts.forEach((o,n)=>$('o'+n).onclick=()=>fin(o));
+T=setInterval(()=>{t-=.1;$('tb').style.width=Math.max(0,t/max*100)+'%';if(t<=0)fin(null)},100)}
+function end(){const pct=Math.round(right/Q.length*100),pass=pct>=90;
+if(full){S.best[k]=S.best[k]||[];if((S.best[k][mode]||0)<pct)S.best[k][mode]=pct;save()}
+if(pass){ok(5);speak('すごい！')}else speak('がんばって！');
+app.innerHTML=`<div class="c"><div class="big">${pass?'🌸':'💪'}</div><h1>${pct}% · ${right}/${Q.length}</h1><p class="sub">${pass?'Đạt rồi! Tuyệt vời!':'Không sao đâu, thử lại nào! Cố lên!'}<br>Điểm: ${score}</p></div>
+${miss.length?'<h2>Từ cần ôn</h2>'+miss.map(x=>`<div class="row"><b>${e(x.j)}</b><small>${e(x.r)}</small><small>${e(x.v)}</small></div>`).join(''):''}
+<button onclick="${k?`quiz('${k}',${mode})`:'home()'}">🔁 ${k?'Làm lại':'Về trang chính'}</button>`}
+next()}
+let unl=0;addEventListener('pointerdown',()=>{if(unl)return;unl=1;try{AC=AC||new(window.AudioContext||window.webkitAudioContext)();AC.resume();const u=new SpeechSynthesisUtterance(' ');u.volume=0;speechSynthesis.speak(u)}catch(x){}},{passive:true});
+for(let n=0;n<14;n++){const p=document.createElement('i');p.style.left=Math.random()*100+'%';p.style.animationDuration=8+Math.random()*8+'s';p.style.animationDelay=-Math.random()*10+'s';$('petals').appendChild(p)}
+fetch('vocab.txt').then(r=>r.text()).then(t=>{D=parse(t);home()}).catch(()=>app.innerHTML='<p class="sub">Chưa tải được vocab.txt.</p>');
+if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').catch(()=>{});
+</script>
+</body>
+</html>

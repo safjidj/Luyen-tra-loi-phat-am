@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="vi"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Phòng thí nghiệm hiệu ứng</title>
+<style>
+:root{color-scheme:light dark;--bg:#fff1f5;--card:#fff;--ink:#4a2433;--sub:#9a6277;--pk:#f06292;--line:#f4c2d3}
+@media(prefers-color-scheme:dark){:root{--bg:#2a1420;--card:#3a1d2c;--ink:#ffeef4;--sub:#e0a9bd;--pk:#ff8fb3;--line:#6a3550}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 system-ui,sans-serif}
+main{max-width:560px;margin:auto;padding:calc(14px + env(safe-area-inset-top)) 16px 90px}
+h1{color:var(--pk);text-align:center;font-size:1.4rem}
+section{background:var(--card);border:1.5px solid var(--line);border-radius:16px;padding:12px 14px;margin-bottom:14px}
+h2{font-size:1.05rem;margin:0}.d{color:var(--sub);font-size:.9rem;margin:2px 0 8px}
+.demo{min-height:60px;overflow:hidden;position:relative}
+button,a.b{font:inherit;color:inherit;background:var(--bg);border:1.5px solid var(--line);border-radius:12px;padding:8px 14px;cursor:pointer;text-decoration:none;display:inline-block;margin-top:8px}
+.chip{display:inline-block;background:var(--pk);color:#fff;border-radius:10px;padding:6px 12px;margin:4px;opacity:0}
+#o{width:90px;height:90px;border-radius:20px;background:var(--pk);margin:8px auto;display:grid;place-items:center;color:#fff;font-size:1.6rem}
+.bar{height:14px;background:var(--line);border-radius:8px;margin:10px 0}.bar i{display:block;height:100%;width:0;background:var(--pk);border-radius:8px}
+.flip{width:180px;height:110px;margin:6px auto;perspective:600px;cursor:pointer}
+.flip>div{position:relative;width:100%;height:100%;transition:transform .7s;transform-style:preserve-3d}
+.flip.on>div{transform:rotateY(180deg)}
+.flip b{position:absolute;inset:0;display:grid;place-items:center;border-radius:14px;background:var(--pk);color:#fff;font-size:1.4rem;backface-visibility:hidden}
+.flip b+b{transform:rotateY(180deg);background:#7e57c2;font-size:1rem;padding:6px;text-align:center}
+.tool{font-size:.9rem}
+</style></head><body><main>
+<h1>✨ Phòng thí nghiệm 14 skill</h1>
+<p class="d" style="text-align:center">Chạm từng nút để trải nghiệm. <a href="index.html" style="color:var(--pk)">← Về web học</a></p>
+
+<section><h2>02 Motion</h2><p class="d">Hiện các thẻ lần lượt, mượt như app.</p><div class="demo" id="d2"><span class="chip">通行権</span><span class="chip">敷金</span><span class="chip">引き渡し</span><span class="chip">契約書</span></div><button id="b2">▶ Chạy</button></section>
+<section><h2>03 Anime.js</h2><p class="d">Hiệu ứng nảy khi trả lời đúng.</p><div class="demo"><div id="o">正解</div></div><button id="b3">▶ Chạy</button></section>
+<section><h2>10 gifenc</h2><p class="d">Tạo ảnh GIF động ngay trên máy, có thể tải về.</p><div class="demo c" id="d10"></div><button id="b10">▶ Tạo GIF</button></section>
+<section><h2>11 Shifty</h2><p class="d">Thanh tiến độ chạy mượt.</p><div class="bar"><i id="s1"></i></div><button id="b11">▶ Chạy</button></section>
+<section><h2>13 TweenJS</h2><p class="d">Di chuyển có gia tốc (easing).</p><div class="demo" style="height:50px"><div id="t1" class="chip" style="opacity:1;position:absolute;left:0">言葉</div></div><button id="b13">▶ Chạy</button></section>
+<section><h2>14 Ola</h2><p class="d">Số điểm tăng mượt thay vì nhảy cóc.</p><div style="font-size:2.2rem;text-align:center" id="sc">0</div><button id="b14">+500 điểm</button></section>
+<section><h2>08 Konva</h2><p class="d">Kéo từ tiếng Nhật thả vào đúng nghĩa.</p><div id="d8" class="demo" style="min-height:260px"></div><div id="k8" class="d"></div></section>
+<section><h2>09 Two.js</h2><p class="d">Cánh hoa anh đào vẽ bằng canvas 2D.</p><div class="demo" id="d9" style="min-height:200px"></div></section>
+<section><h2>05 Lottie-web</h2><p class="d">Chạy file animation xuất từ After Effects (ở đây là JSON nhỏ).</p><div class="demo" id="d5" style="height:140px"></div></section>
+<section><h2>12 Thẻ 3D (CSS, thay cho LUME)</h2><p class="d">Chạm để lật thẻ từ vựng.</p><div class="flip" id="f1"><div><b>敷金</b><b>tiền đặt cọc thuê nhà</b></div></div></section>
+<section class="tool"><h2>01 · 04 · 06 · 07 · 12</h2><p class="d">Nhóm công cụ dựng, không chạy trong trang tĩnh: affectUI (giao diện React cho agent), Remotion Skills (làm video bằng React), Manim (video toán bằng Python), Motion Canvas (video vector), LUME (3D bằng HTML, mình chưa gắn được bản này).</p></section>
+
+<script src="vendor/motion.js"></script><script src="vendor/anime.min.js"></script><script src="vendor/gifenc.min.js"></script>
+<script src="vendor/shifty.js"></script><script src="vendor/tweenjs.min.js"></script><script src="vendor/ola.min.js"></script>
+<script src="vendor/konva.min.js"></script><script src="vendor/two.min.js"></script><script src="vendor/lottie.min.js"></script>
+<script>
+const $=id=>document.getElementById(id),pk='#f06292';
+const run=(id,f)=>{$(id).onclick=()=>{try{f()}catch(e){alert('Lỗi: '+e.message)}}};
+run('b2',()=>{Motion.animate('#d2 .chip',{opacity:[0,1],y:[24,0]},{delay:Motion.stagger(.12),duration:.5})});
+run('b3',()=>{anime.animate('#o',{scale:[1,1.5,1],rotate:[0,360],duration:700,ease:'outElastic(1,.6)'})});
+run('b11',()=>{$('s1').style.width='0';shifty.tween({from:{w:0},to:{w:100},duration:1200,easing:'easeOutQuad',render:s=>$('s1').style.width=s.w+'%'})});
+run('b13',()=>{const o={x:0},tw=TweenJS.Tween.get(o,{paused:true}).to({x:Math.max(0,$('t1').parentNode.clientWidth-80)},1200,TweenJS.Ease.bounceOut),t0=performance.now();(function f(){const t=performance.now()-t0;tw.setPosition(t);$('t1').style.left=o.x+'px';if(t<1300)requestAnimationFrame(f)})()});
+const ola=Ola({v:0},700);let sc=0;(function f(){$('sc').textContent=Math.round(ola.v);requestAnimationFrame(f)})();
+run('b14',()=>{sc+=500;ola.v=sc});
+run('b10',()=>{const W=160,H=90,c=document.createElement('canvas');c.width=W;c.height=H;const x=c.getContext('2d'),g=gifenc.GIFEncoder();
+for(let i=0;i<20;i++){x.fillStyle='#fff1f5';x.fillRect(0,0,W,H);x.fillStyle=pk;x.beginPath();x.arc(20+i*6,45+Math.sin(i/3)*20,12,0,7);x.fill();x.fillStyle='#4a2433';x.font='20px sans-serif';x.fillText('敷金',60,50);
+const d=x.getImageData(0,0,W,H).data,p=gifenc.quantize(d,32);g.writeFrame(gifenc.applyPalette(d,p),W,H,{palette:p,delay:80})}
+g.finish();const u=URL.createObjectURL(new Blob([g.bytes()],{type:'image/gif'}));$('d10').innerHTML=`<img src="${u}" width="160"><br><a class="b" href="${u}" download="demo.gif">⬇ Tải GIF</a>`});
+{const P=[['通行権','quyền đi lại'],['敷金','tiền đặt cọc'],['引き渡し','bàn giao']],ys=[0,1,2].sort(()=>Math.random()-.5),w=Math.min(320,$('d8').clientWidth||320),st=new Konva.Stage({container:'d8',width:w,height:250}),L=new Konva.Layer();st.add(L);let n=0;
+P.forEach((p,i)=>{L.add(new Konva.Rect({x:w-130,y:10+i*80,width:125,height:60,stroke:pk,dash:[6,4],cornerRadius:10}),new Konva.Text({x:w-130,y:10+i*80,width:125,height:60,text:p[1],align:'center',verticalAlign:'middle',fontSize:15,fill:'#9a6277'}));
+const g=new Konva.Group({x:6,y:10+ys[i]*80,draggable:true}),oy=g.y();g.add(new Konva.Rect({width:100,height:60,fill:pk,cornerRadius:10}),new Konva.Text({width:100,height:60,text:p[0],align:'center',verticalAlign:'middle',fontSize:20,fill:'#fff'}));L.add(g);
+g.on('dragend',()=>{const ok=Math.abs(g.x()+50-(w-67))<70&&Math.abs(g.y()+30-(40+i*80))<35;if(ok){g.draggable(false);g.to({x:w-130+12,y:10+i*80,duration:.2});if(++n==3)$('k8').textContent='🎉 Xong rồi!'}else g.to({x:6,y:oy,duration:.3})})})}
+{const w=Math.min(320,$('d9').clientWidth||320),two=new Two({type:Two.Types.canvas,width:w,height:200}).appendTo($('d9')),ps=[];for(let i=0;i<14;i++){const p=two.makeEllipse(Math.random()*w,Math.random()*200,9,5);p.fill='#f48fb1';p.noStroke();p.vy=.6+Math.random();ps.push(p)}
+two.bind('update',()=>ps.forEach(p=>{p.translation.y+=p.vy;p.translation.x+=Math.sin(p.translation.y/25)*.7;p.rotation+=.04;if(p.translation.y>210)p.translation.y=-10})).play()}
+{const e={a:0,k:[0.94,0.38,0.57,1]},ez={i:{x:[.5,.5,.5],y:[1,1,1]},o:{x:[.5,.5,.5],y:[0,0,0]}},tr={ty:'tr',p:{a:0,k:[0,0]},a:{a:0,k:[0,0]},s:{a:0,k:[100,100]},r:{a:0,k:0},o:{a:0,k:100}};
+lottie.loadAnimation({container:$('d5'),renderer:'svg',loop:true,autoplay:true,animationData:{v:'5.7.0',fr:30,ip:0,op:60,w:200,h:200,ddd:0,assets:[],layers:[{ddd:0,ind:1,ty:4,nm:'c',sr:1,ao:0,ip:0,op:60,st:0,bm:0,
+ks:{o:{a:0,k:100},r:{a:1,k:[{t:0,s:[0],i:{x:[.5],y:[1]},o:{x:[.5],y:[0]}},{t:60,s:[360]}]},p:{a:0,k:[100,100,0]},a:{a:0,k:[0,0,0]},s:{a:1,k:[{t:0,s:[60,60,100],...ez},{t:30,s:[120,120,100],...ez},{t:60,s:[60,60,100]}]}},
+shapes:[{ty:'gr',nm:'g',it:[{ty:'rc',d:1,s:{a:0,k:[80,80]},p:{a:0,k:[0,0]},r:{a:0,k:22}},{ty:'fl',c:e,o:{a:0,k:100}},tr]}]}]}})}
+$('f1').onclick=()=>$('f1').classList.toggle('on');
+</script></main></body></html>
