@@ -24,17 +24,17 @@ button{font:inherit;color:inherit;background:var(--card);border:1.5px solid var(
 </style></head><body><main>
 <h1>🎮 5 cách học kiểu game</h1>
 <p class="t">Chạm từng tab để chơi thử · <a href="index.html" style="color:var(--pk)">← Về web học</a></p>
-<div class="tabs" id="tb"></div><div id="st"></div>
+<select id="ls" style="width:100%;font:inherit;padding:8px;border-radius:12px;border:1.5px solid var(--line);background:var(--card);color:var(--ink)"><option>Đang tải từ vựng...</option></select><div class="tabs" id="tb"></div><div id="st"></div>
 <script src="vendor/anime.min.js"></script><script src="vendor/shifty.js"></script>
 <script>
 const $=id=>document.getElementById(id),st=$('st');
-const W=[['敷金','tiền đặt cọc'],['通行権','quyền đi lại'],['引き渡し','bàn giao'],['契約書','hợp đồng'],['振込','chuyển khoản'],['私道','đường tư nhân'],['所有権','quyền sở hữu'],['近隣住民','người dân lân cận']];
+let W=[['敷金','tiền đặt cọc'],['通行権','quyền đi lại'],['引き渡し','bàn giao'],['契約書','hợp đồng'],['振込','chuyển khoản'],['私道','đường tư nhân'],['所有権','quyền sở hữu'],['近隣住民','người dân lân cận']];
 const shuf=a=>a.slice().sort(()=>Math.random()-.5),MALE=/ichiro|otoya|keita|takumi|hattori|ryu|male|男/i;
 function say(t){try{const s=speechSynthesis,u=new SpeechSynthesisUtterance(t);u.lang='ja-JP';u.rate=.85;const vs=s.getVoices().filter(v=>/^ja/i.test(v.lang)),m=vs.find(v=>MALE.test(v.name));if(m)u.voice=m;else{if(vs[0])u.voice=vs[0];u.pitch=.6}s.cancel();setTimeout(()=>s.speak(u),80)}catch(e){}}
 const pop=(el,k=1.2)=>{try{anime.animate(el,{scale:[1,k,1],duration:300})}catch(e){}};
 const shake=el=>{try{anime.animate(el,{translateX:[0,-12,12,-8,0],duration:300})}catch(e){}};
 let G=0,raf=0;
-function ask(host,onAns){const x=W[Math.random()*W.length|0],o=shuf([x].concat(shuf(W.filter(w=>w!==x)).slice(0,3)));
+function ask(host,onAns){const x=W[Math.random()*W.length|0],o=shuf([x].concat(shuf(W.filter(w=>w[1]!==x[1])).slice(0,3)));
 host.innerHTML=`<div class="q">${x[0]}</div>`+o.map((w,i)=>`<button id="o${i}">${w[1]}</button>`).join('');say(x[0]);
 let d=0;o.forEach((w,i)=>$('o'+i).onclick=()=>{if(d)return;d=1;const g=w===x;$('o'+i).classList.add(g?'ok':'no');if(!g)o.forEach((v,j)=>v===x&&$('o'+j).classList.add('ok'));setTimeout(()=>onAns(g),650)})}
 function boss(){G++;let b=100,p=3;st.innerHTML=`<p class="t">Trả lời đúng để đánh trùm. Sai là mất tim!</p><div class="big" id="bs">👹</div><div class="bar"><i id="bb"></i></div><p class="t" id="hp"></p><div id="qq"></div>`;
@@ -45,17 +45,17 @@ let LV=[0,-1,-1,-1,-1];
 function map(){G++;st.innerHTML=`<p class="t">Qua chặng để mở khóa chặng tiếp theo (cần ≥ 2/3 đúng)</p><div class="map">`+LV.map((s,i)=>`<button id="n${i}" class="${s<0?'lock':''}">${s<0?'🔒':s>0?'⭐'.repeat(s):i+1}</button>`).join('')+`</div><div id="qq"></div>`;
 LV.forEach((s,i)=>$('n'+i).onclick=()=>{if(s<0)return shake($('n'+i));let k=0,c=0;const nx=()=>{if(k==3){const v=Math.max(c,0);LV[i]=Math.max(LV[i],v);if(c>=2&&i<4&&LV[i+1]<0)LV[i+1]=0;$('qq').innerHTML=`<div class="q">${'⭐'.repeat(c)||'💪'}</div>`;setTimeout(map,1100);return}
 k++;ask($('qq'),g=>{if(g)c++;nx()})};nx()})}
-const SN=[[['この道は','私道','ですか？'],'Con đường này có phải đường tư nhân không?'],[['敷金は','まだ','支払って','いません。'],'Tôi vẫn chưa thanh toán tiền đặt cọc.'],[['もう一度','お願い','します。'],'Xin hãy nói lại một lần nữa.']];
-function build(i=0){G++;i%=SN.length;const [p,v]=SN[i];let a=[];st.innerHTML=`<p class="t">Chạm các khối để xếp thành câu đúng</p><div class="q" style="font-size:1.1rem">${v}</div><div class="ans" id="an"></div><div class="chips" id="ch"></div>`;
+const DSN=[[['この道は','私道','ですか？'],'Con đường này có phải đường tư nhân không?']];let SN=[[['この道は','私道','ですか？'],'Con đường này có phải đường tư nhân không?'],[['敷金は','まだ','支払って','いません。'],'Tôi vẫn chưa thanh toán tiền đặt cọc.'],[['もう一度','お願い','します。'],'Xin hãy nói lại một lần nữa.']];
+function build(i=0){G++;if(!SN.length)SN=DSN;i%=SN.length;const [p,v]=SN[i];let a=[];st.innerHTML=`<p class="t">Chạm các khối để xếp thành câu đúng</p><div class="q" style="font-size:1.1rem">${v}</div><div class="ans" id="an"></div><div class="chips" id="ch"></div>`;
 shuf(p).forEach(w=>{const b=document.createElement('button');b.textContent=w;b.onclick=()=>{b.style.visibility='hidden';a.push(w);$('an').textContent=a.join('');pop($('an'),1.05);if(a.length==p.length){if(a.join('')==p.join('')){$('an').classList.add('ok');say(p.join(''));setTimeout(()=>build(i+1),1500)}else{$('an').classList.add('no');shake($('an'));setTimeout(()=>build(i),900)}}};$('ch').appendChild(b)})}
 function arcade(){G++;const me=G;let sc=0,li=3,sp=.6,cb=1,y=0,x;st.innerHTML=`<p class="t" id="hd"></p><div id="fz" style="position:relative;height:200px"><div class="fall" id="fw"></div></div><div id="op"></div>`;
-const nw=()=>{x=W[Math.random()*W.length|0];y=0;$('fw').textContent=x[0];const o=shuf([x].concat(shuf(W.filter(w=>w!==x)).slice(0,2)));$('op').innerHTML=o.map((w,i)=>`<button id="o${i}">${w[1]}</button>`).join('');o.forEach((w,i)=>$('o'+i).onclick=()=>{if(w===x){sc+=10*cb;cb++;sp+=.08;pop($('hd'));nw()}else{li--;cb=1;shake(st);li>0?nw():over()}})};
+const nw=()=>{x=W[Math.random()*W.length|0];y=0;$('fw').textContent=x[0];const o=shuf([x].concat(shuf(W.filter(w=>w[1]!==x[1])).slice(0,2)));$('op').innerHTML=o.map((w,i)=>`<button id="o${i}">${w[1]}</button>`).join('');o.forEach((w,i)=>$('o'+i).onclick=()=>{if(w===x){sc+=10*cb;cb++;sp+=.08;pop($('hd'));nw()}else{li--;cb=1;shake(st);li>0?nw():over()}})};
 const hd=()=>$('hd').textContent=`Điểm ${sc} · Combo x${cb} · ${'❤️'.repeat(Math.max(li,0))}`;
 const over=()=>{cancelAnimationFrame(raf);me==G&&($('fz').innerHTML=`<div class="q" style="padding-top:60px">Hết giờ! ${sc} điểm</div>`,$('op').innerHTML='<button id="r">Chơi lại</button>',$('r').onclick=arcade)};
 const lp=()=>{if(me!=G)return;y+=sp;$('fw').style.top=y+'px';hd();if(y>165){li--;cb=1;shake(st);if(li<=0)return over();nw()}raf=requestAnimationFrame(lp)};nw();lp()}
-const RP=[['Bạn muốn hỏi giá món đồ','これ、いくらですか？','三百円です。'],['Bạn muốn mua món đó','これください。','ありがとうございます。'],['Bạn cần tìm nhà vệ sinh','トイレはどこですか？','あちらです。'],['Bạn chưa nghe rõ, nhờ nói lại','もう一度お願いします。','三百円です。']],RA=['これ、いくらですか？','これください。','トイレはどこですか？','もう一度お願いします。','レジはどこですか？','お釣りお願いします。'];
-function roleTap(i=0){G++;if(i>=RP.length){st.innerHTML='<div class="big">🛍️</div><div class="q">Mua đồ thành công!</div><button id="r">Chơi lại</button>';$('r').onclick=()=>role(0);say('すごい！');return}
-const [s,c,n]=RP[i],o=shuf([c].concat(shuf(RA.filter(z=>z!==c)).slice(0,2)));st.innerHTML=`<p class="t">Cửa hàng · lượt ${i+1}/${RP.length}</p><div class="npc">🧑‍🍳 いらっしゃいませ。</div><p class="q" style="font-size:1.1rem">${s}</p>`+o.map((w,j)=>`<button id="o${j}">${w}</button>`).join('');
+let RP=[['Bạn muốn hỏi giá món đồ','これ、いくらですか？','三百円です。'],['Bạn muốn mua món đó','これください。','ありがとうございます。'],['Bạn cần tìm nhà vệ sinh','トイレはどこですか？','あちらです。'],['Bạn chưa nghe rõ, nhờ nói lại','もう一度お願いします。','三百円です。']],RA=['これ、いくらですか？','これください。','トイレはどこですか？','もう一度お願いします。','レジはどこですか？','お釣りお願いします。'];
+function roleTap(i=0){G++;if(i==0)mkRP();if(i>=RPG.length){st.innerHTML='<div class="big">🛍️</div><div class="q">Mua đồ thành công!</div><button id="r">Chơi lại</button>';$('r').onclick=()=>role(0);say('すごい！');return}
+const [s,c,n]=RPG[i],o=shuf([c].concat(shuf(RA.filter(z=>z!==c)).slice(0,2)));st.innerHTML=`<p class="t">Cửa hàng · lượt ${i+1}/${RPG.length}</p><div class="npc">🧑‍🍳 いらっしゃいませ。</div><p class="q" style="font-size:1.1rem">${s}</p>`+o.map((w,j)=>`<button id="o${j}">${w}</button>`).join('');
 o.forEach((w,j)=>$('o'+j).onclick=()=>{if(w!==c){$('o'+j).classList.add('no');shake($('o'+j));return}$('o'+j).classList.add('ok');say(w);setTimeout(()=>{st.innerHTML+=`<div class="npc">🧑‍🍳 ${n}</div>`;say(n);setTimeout(()=>role(i+1),1800)},900)})}
 
 const TK=[['Bạn muốn hỏi giá','これ、いくらですか？','これいくらですか','三百円です。'],['Bạn muốn mua món đó','これください。','これください','ありがとうございます。'],['Bạn cần tìm nhà vệ sinh','トイレはどこですか？','といれはどこですか','あちらです。'],['Bạn chưa nghe rõ, nhờ nói lại','もう一度お願いします。','もういちどおねがいします','三百円です。']];
@@ -72,11 +72,11 @@ if(ok){say(j);setTimeout(()=>{$('rs').innerHTML='🧑‍🍳 '+n;say(n);setTimeo
 RC.onerror=e=>{if(me!=G)return;$('rs').textContent=({'not-allowed':'Chưa cho phép micro: vào Cài đặt Safari > Micro, chọn Cho phép.','service-not-allowed':'Cần bật Siri và Đọc chính tả trong Cài đặt iPhone.','no-speech':'Không nghe thấy gì, thử lại nhé.'})[e.error]||'Lỗi: '+e.error};
 RC.onend=()=>{if(me==G&&$('mc'))$('mc').textContent='🎤 Bấm rồi đọc to'};try{RC.start()}catch(e){}}}
 
-const RM={'これ、いくらですか？':'これいくらですか','これください。':'これください','トイレはどこですか？':'といれはどこですか','もう一度お願いします。':'もういちどおねがいします','レジはどこですか？':'れじはどこですか','お釣りお願いします。':'おつりおねがいします'};
-function role(i=0){G++;const me=G;try{RC&&RC.abort()}catch(e){}if(!SR)return roleTap(i);
-if(i>=RP.length){st.innerHTML='<div class="big">🛍️</div><div class="q">Mua đồ thành công!</div><button id="r">Chơi lại</button>';$('r').onclick=()=>role(0);say('すごい！');return}
-const [s,c,n]=RP[i],o=shuf([c].concat(shuf(RA.filter(z=>z!==c)).slice(0,2)));let d=0;
-st.innerHTML=`<p class="t">Cửa hàng · lượt ${i+1}/${RP.length}</p><div class="npc">🧑‍🍳 いらっしゃいませ。</div><p class="q" style="font-size:1.1rem">${s}</p>`+o.map((w,j)=>`<button id="o${j}">${w}</button>`).join('')+`<button id="mc" style="width:auto;padding:6px 14px">🎤</button>`;
+let RM={'これ、いくらですか？':'これいくらですか','これください。':'これください','トイレはどこですか？':'といれはどこですか','もう一度お願いします。':'もういちどおねがいします','レジはどこですか？':'れじはどこですか','お釣りお願いします。':'おつりおねがいします'};
+function role(i=0){G++;const me=G;if(i==0)mkRP();try{RC&&RC.abort()}catch(e){}if(!SR)return roleTap(i);
+if(i>=RPG.length){st.innerHTML='<div class="big">🛍️</div><div class="q">Mua đồ thành công!</div><button id="r">Chơi lại</button>';$('r').onclick=()=>role(0);say('すごい！');return}
+const [s,c,n]=RPG[i],o=shuf([c].concat(shuf(RA.filter(z=>z!==c)).slice(0,2)));let d=0;
+st.innerHTML=`<p class="t">Cửa hàng · lượt ${i+1}/${RPG.length}</p><div class="npc">🧑‍🍳 いらっしゃいませ。</div><p class="q" style="font-size:1.1rem">${s}</p>`+o.map((w,j)=>`<button id="o${j}">${w}</button>`).join('')+`<button id="mc" style="width:auto;padding:6px 14px">🎤</button>`;
 const pick=w=>{if(d)return;d=1;try{RC&&RC.abort()}catch(e){}const g=w===c;o.forEach((v,j)=>{if(v===c)$('o'+j).classList.add('ok');else if(v===w)$('o'+j).classList.add('no')});if(g)say(w);
 if(g)setTimeout(()=>{st.innerHTML+=`<div class="npc">🧑‍🍳 ${n}</div>`;say(n)},900);setTimeout(()=>role(i+1),g?2700:1500)};
 o.forEach((w,j)=>$('o'+j).onclick=()=>pick(w));
@@ -84,8 +84,17 @@ const start=()=>{if(d)return;try{RC&&RC.abort()}catch(e){}RC=new SR();RC.lang='j
 RC.onresult=e=>{if(me!=G||d)return;const al=[...e.results[0]].map(x=>x.transcript);let bw=null,bs=0;o.forEach(w=>{const v=Math.max(...al.map(t=>Math.max(sim(t,w),sim(t,RM[w]||w))));if(v>bs){bs=v;bw=w}});if(bw&&bs>=.5)pick(bw);else{$('mc').textContent='🎤';setTimeout(start,300)}};
 RC.onerror=()=>{if(me==G&&$('mc'))$('mc').textContent='🎤'};RC.onend=()=>{if(me==G&&!d&&$('mc'))$('mc').textContent='🎤'};try{RC.start()}catch(e){}};
 $('mc').onclick=start;setTimeout(()=>{if(me==G)start()},400)}
+
+let DB=null,SEL='',pool=[],RPG=[];
+function parse(t){const L={};let c=null;for(let l of t.split(/\r?\n/)){l=l.trim();if(!l||l.startsWith('//'))continue;const m=l.match(/^#\s*([A-Z]{0,4}\d+)\s*$/);if(m){c=m[1];L[c]=[];continue}if(!c)continue;const p=l.split('|').map(s=>s.trim());if(p.length<2||!p[0])continue;const x=p.length==2?{j:p[0],r:'',v:p[1]}:{j:p[0],r:p[1],v:p[2]};if(x.v)L[c].push({...x,s:/[。？]$/.test(x.j)})}return L}
+const chunk=j=>j.replace(/、/g,'、|').replace(/([はがをにでもへとの])(?=[\u4e00-\u9fff\u30a0-\u30ff])/g,'$1|').split('|').filter(Boolean);
+function rebuild(){const ks=SEL?[SEL]:Object.keys(DB);let ws=[],ss=[];ks.forEach(k=>DB[k].forEach(x=>(x.s?ss:ws).push(x)));
+const seen=new Set();W=ws.filter(x=>!seen.has(x.v)&&seen.add(x.v)).map(x=>[x.j,x.v]);
+SN=shuf(ss.filter(x=>x.j.length<=40).map(x=>[chunk(x.j),x.v]).filter(a=>a[0].length>=3&&a[0].length<=7));
+pool=ss.filter(x=>x.j.length<=16);if(pool.length<4)pool=ss.slice(0,8);RA=pool.map(x=>x.j);RM={};ss.forEach(x=>RM[x.j]=x.r.replace(/[。？！、]/g,''))}
+function mkRP(){const rs=['はい、どうぞ。','わかりました。','ありがとうございます。'];RPG=shuf(pool).slice(0,5).map(x=>['Bạn muốn nói: '+x.v,x.j,shuf(rs)[0]]);if(!RPG.length)RPG=RP}
 const M=[['👹 Trùm',boss],['🗺️ Chặng',map],['🧩 Ghép',build],['☄️ Arcade',arcade],['🛍️ Vai']];M[4].push(role);
 M[4]=['🛍️ Vai',role];
 M.forEach((m,i)=>{const b=document.createElement('button');b.textContent=m[0];b.onclick=()=>{cancelAnimationFrame(raf);try{RC&&RC.abort()}catch(e){}[...$('tb').children].forEach(c=>c.classList.remove('on'));b.classList.add('on');m[1]()};$('tb').appendChild(b)});
-$('tb').children[0].click();
+fetch('vocab.txt').then(r=>r.text()).then(t=>{DB=parse(t);const s=$('ls');s.innerHTML='<option value="">Tất cả bài ('+Object.keys(DB).length+')</option>'+Object.keys(DB).map(k=>`<option value="${k}">Bài ${k} · ${DB[k].length} mục</option>`).join('');s.onchange=()=>{SEL=s.value;rebuild();const on=[...$('tb').children].find(c=>c.classList.contains('on'));(on||$('tb').children[0]).click()};rebuild();$('tb').children[0].click()}).catch(()=>$('tb').children[0].click());
 </script></main></body></html>
