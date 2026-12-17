@@ -93,8 +93,29 @@ const seen=new Set();W=ws.filter(x=>!seen.has(x.v)&&seen.add(x.v)).map(x=>[x.j,x
 SN=shuf(ss.filter(x=>x.j.length<=40).map(x=>[chunk(x.j),x.v]).filter(a=>a[0].length>=3&&a[0].length<=7));
 pool=ss.filter(x=>x.j.length<=16);if(pool.length<4)pool=ss.slice(0,8);RA=pool.map(x=>x.j);RM={};ss.forEach(x=>RM[x.j]=x.r.replace(/[。？！、]/g,''))}
 function mkRP(){const rs=['はい、どうぞ。','わかりました。','ありがとうございます。'];RPG=shuf(pool).slice(0,5).map(x=>['Bạn muốn nói: '+x.v,x.j,shuf(rs)[0]]);if(!RPG.length)RPG=RP}
+
+let RPS=[];
+function parseRP(t){const o=[];let c=null;for(let l of t.split(/\r?\n/)){l=l.trim();if(!l||l.startsWith('//'))continue;if(l[0]=='#'){c={n:l.slice(1).trim(),t:[]};o.push(c);continue}const p=l.split('|');if(c&&p.length>=4)c.t.push({npc:p[0],vi:p[1],ja:p[2],r:p[3]})}return o.filter(s=>s.t.length)}
+function sayE(t,cb){let f=0;const fin=()=>{if(!f){f=1;cb&&cb()}};try{const s=speechSynthesis,u=new SpeechSynthesisUtterance(t);u.lang='ja-JP';u.rate=.85;const vs=s.getVoices().filter(v=>/^ja/i.test(v.lang)),m=vs.find(v=>MALE.test(v.name));if(m)u.voice=m;else{if(vs[0])u.voice=vs[0];u.pitch=.6}u.onend=fin;u.onerror=fin;s.cancel();setTimeout(()=>s.speak(u),80);setTimeout(fin,t.length*300+2500)}catch(e){fin()}}
+function roleMenu(){G++;try{RC&&RC.abort()}catch(e){}
+if(!RPS.length){st.innerHTML='<p class="t">Chưa tải được roleplay.txt</p>';return}
+st.innerHTML='<p class="t">Chọn một tình huống để luyện hội thoại</p>'+RPS.map((s,i)=>`<button id="sc${i}" style="text-align:left">${s.n} <span style="color:var(--sub)">· ${s.t.length} lượt</span></button>`).join('')+'<button id="scr" style="text-align:left">🎲 Trộn tất cả tình huống <span style="color:var(--sub)">· 8 lượt ngẫu nhiên</span></button>';
+RPS.forEach((s,i)=>$('sc'+i).onclick=()=>roleRun(s.t,s.n));$('scr').onclick=()=>roleRun(shuf(RPS.flatMap(s=>s.t)).slice(0,8),'🎲 Trộn')}
+function roleRun(T,name,i=0,sc=0,ms=[]){G++;const me=G;try{RC&&RC.abort()}catch(e){}
+if(i>=T.length){const pc=sc/T.length;st.innerHTML=`<div class="big">${pc>=.9?'🌸':pc>=.6?'👍':'💪'}</div><div class="q">${sc}/${T.length} · ${pc>=.9?'⭐⭐⭐':pc>=.6?'⭐⭐':'⭐'}</div>`+(ms.length?'<p class="t">Câu cần ôn:</p>'+ms.map(t=>`<div class="npc" style="font-size:.9rem">${t.vi}<br><b>${t.ja}</b></div>`).join(''):'<p class="t">Hoàn hảo!</p>')+'<button id="a1">🔁 Chơi lại</button><button id="a2">📋 Chọn tình huống khác</button>';
+$('a1').onclick=()=>roleRun(T,name);$('a2').onclick=roleMenu;say(pc>=.9?'すごい！':'がんばって！');return}
+const t=T[i],all=RPS.flatMap(s=>s.t),RR={};all.forEach(x=>RR[x.ja]=x.r);
+let ds=shuf([...new Set(T.map(x=>x.ja))].filter(z=>z!==t.ja)).slice(0,2);if(ds.length<2)ds=ds.concat(shuf([...new Set(all.map(x=>x.ja))].filter(z=>z!==t.ja&&!ds.includes(z))).slice(0,2-ds.length));
+const o=shuf([t.ja].concat(ds));let d=0;
+st.innerHTML=`<p class="t">${name} · lượt ${i+1}/${T.length}</p><div class="npc" id="np">🧑‍💼 ${t.npc} <button id="rp" style="width:auto;padding:2px 10px;margin:0 0 0 6px">🔊</button></div><p class="q" style="font-size:1.1rem">${t.vi}</p>`+o.map((w,j)=>`<button id="o${j}">${w}</button>`).join('')+(SR?'<button id="mc" style="width:auto;padding:6px 14px">🎤</button>':'');
+const pick=w=>{if(d)return;d=1;try{RC&&RC.abort()}catch(e){}const g=w===t.ja;o.forEach((v,j)=>{if(v===t.ja)$('o'+j).classList.add('ok');else if(v===w)$('o'+j).classList.add('no')});say(t.ja);setTimeout(()=>roleRun(T,name,i+1,sc+(g?1:0),g?ms:ms.concat([t])),2300)};
+o.forEach((w,j)=>$('o'+j).onclick=()=>pick(w));$('rp').onclick=()=>say(t.npc);
+const start=()=>{if(d||!SR)return;try{RC&&RC.abort()}catch(e){}RC=new SR();RC.lang='ja-JP';RC.maxAlternatives=5;$('mc').textContent='🎙️';
+RC.onresult=e=>{if(me!=G||d)return;const al=[...e.results[0]].map(x=>x.transcript);let bw=null,bs=0;o.forEach(w=>{const v=Math.max(...al.map(x=>Math.max(sim(x,w),sim(x,RR[w]||w))));if(v>bs){bs=v;bw=w}});if(bw&&bs>=.5)pick(bw);else{$('mc').textContent='🎤';setTimeout(start,300)}};
+RC.onerror=()=>{if(me==G&&$('mc'))$('mc').textContent='🎤'};RC.onend=()=>{if(me==G&&!d&&$('mc'))$('mc').textContent='🎤'};try{RC.start()}catch(e){}};
+if(SR)$('mc').onclick=start;sayE(t.npc,()=>{if(me==G&&SR)start()})}
 const M=[['👹 Trùm',boss],['🗺️ Chặng',map],['🧩 Ghép',build],['☄️ Arcade',arcade],['🛍️ Vai']];M[4].push(role);
-M[4]=['🛍️ Vai',role];
+M[4]=['🛍️ Vai',roleMenu];
 M.forEach((m,i)=>{const b=document.createElement('button');b.textContent=m[0];b.onclick=()=>{cancelAnimationFrame(raf);try{RC&&RC.abort()}catch(e){}[...$('tb').children].forEach(c=>c.classList.remove('on'));b.classList.add('on');m[1]()};$('tb').appendChild(b)});
-fetch('vocab.txt').then(r=>r.text()).then(t=>{DB=parse(t);const s=$('ls');s.innerHTML='<option value="">Tất cả bài ('+Object.keys(DB).length+')</option>'+Object.keys(DB).map(k=>`<option value="${k}">Bài ${k} · ${DB[k].length} mục</option>`).join('');s.onchange=()=>{SEL=s.value;rebuild();const on=[...$('tb').children].find(c=>c.classList.contains('on'));(on||$('tb').children[0]).click()};rebuild();$('tb').children[0].click()}).catch(()=>$('tb').children[0].click());
+fetch('roleplay.txt').then(r=>r.text()).then(t=>{RPS=parseRP(t)}).catch(()=>{});fetch('vocab.txt').then(r=>r.text()).then(t=>{DB=parse(t);const s=$('ls');s.innerHTML='<option value="">Tất cả bài ('+Object.keys(DB).length+')</option>'+Object.keys(DB).map(k=>`<option value="${k}">Bài ${k} · ${DB[k].length} mục</option>`).join('');s.onchange=()=>{SEL=s.value;rebuild();const on=[...$('tb').children].find(c=>c.classList.contains('on'));(on||$('tb').children[0]).click()};rebuild();$('tb').children[0].click()}).catch(()=>$('tb').children[0].click());
 </script></main></body></html>
